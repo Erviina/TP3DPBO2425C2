@@ -2,8 +2,10 @@ Saya Ervina Kusnanda dengan NIM 2409082 mengerjakan Tugas Praktikum 2 dalam mata
 
 
 disini saya ngambil tema terkait pengusaha.
+## Desain diagram
+![Diagram](https://github.com/Erviina/TP3DPBO2425C2/blob/main/diagramTP3.png?raw=true)
 
-## kelas dan atribut yg digunakan sebagai berikut :
+## kelas dan atribut yg digunakan :
 1. kelas pengusaha
     atribut :
     - kode usaha    (kode unik usaha) 
@@ -111,3 +113,15 @@ kenapa aku buat hubungan nya seperti ini karna di masa depan jika ada pengusaha 
 - Program kemudian membuat pedagang buah dengan informasi pemilik usaha, tahun mulai dagang, dan jenis dagang, lalu menambahkan buah dan tempat jualan yang dimiliki pedagang tersebut, kemudian mencetak data pedagang secara rapi. 
 - Eksportir buah juga dibuat dengan atribut tahun mulai ekspor, status dagang, daftar buah yang diekspor, dan daftar negara tujuan ekspor, serta menampilkan tabel buah dan negara ekspor beserta standar masing-masing. 
 - Selain itu, dibuat olahan buah seperti salad dengan daftar bahan yang digunakan dari objek buah. Setelah data awal selesai, program menambahkan data baru: pedagang mendapat buah dan tempat baru, eksportir menambah buah dan negara tujuan ekspor baru, serta olahan buah menambah bahan baru, lalu mencetak kembali seluruh data untuk menunjukkan kondisi terbaru.
+
+## Dokumentasi C++
+![tampilkan data](https://github.com/Erviina/TP3DPBO2425C2/blob/main/TP3cpp/ss%20dokumentasi/tampilkan%20data.png?raw=true)
+![Data bertambah](https://github.com/Erviina/TP3DPBO2425C2/blob/main/TP3cpp/ss%20dokumentasi/data%20bertambah.png?raw=true)
+
+## Dokumentasi python
+![tampilkan data](https://github.com/Erviina/TP3DPBO2425C2/blob/main/TP3python/ss%20dokumentasi/tampilkan%20data.png?raw=true)
+![tambah data](https://github.com/Erviina/TP3DPBO2425C2/blob/main/TP3python/ss%20dokumentasi/data%20bertambah.png?raw=true)
+
+## Dokumentasi java
+![tampilkan data](https://github.com/Erviina/TP3DPBO2425C2/blob/main/TP3java/ss%20dokumentasi/tampilkan%20data.png?raw=true)
+![data bertambah](https://github.com/Erviina/TP3DPBO2425C2/blob/main/TP3java/ss%20dokumentasi/data%20bertambah.png?raw=true)
