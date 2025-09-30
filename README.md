@@ -6,8 +6,9 @@ disini saya ngambil tema terkait pengusaha.
 ![Diagram](https://github.com/Erviina/TP3DPBO2425C2/blob/main/diagramTP3.png?raw=true)
 
 ## kelas dan atribut yg digunakan :
-1. kelas pengusaha
-    atribut :
+1. kelas Pengusaha
+
+   atribut :
     - kode usaha    (kode unik usaha) 
     - nik           (nomor identitas pemilik usaha)
     - nama          (nama pemilik usaha) 
@@ -18,8 +19,9 @@ disini saya ngambil tema terkait pengusaha.
     - Getter/Setter (ambil/ubah data pemilik usaha)
     - info(), menampilkan info singkat pengusaha.
 
-2. kelas pedagang buah
-    atribut :
+2. kelas PedagangBuah
+
+   atribut :
     - tahun awal dagang     (kapan mulai berdagang)
     - jenis dagang (jenis dagangannya, misal reseller/produksi jualan) 
     - list buah             (daftar buah yang dijual) 
@@ -31,8 +33,9 @@ disini saya ngambil tema terkait pengusaha.
     - tambah_tempat(tempat) untuk tambahin tempat jualan.
     - cetak(), cetak semua info pedagang, termasuk tabel buah & tempat jualan 
 
-3. kelas eksportir buah 
-    atribut :
+3. kelas EksportirBuah 
+
+   atribut :
     - tahun awal ekspor     (kapan mulai ekspor)     
     - status dagang (y/n)   (aktif atau tidak aktif) 
     - liat buah             (daftar buah yang diekspor)
@@ -44,8 +47,9 @@ disini saya ngambil tema terkait pengusaha.
     - tambah_negara(negara) untuk tambahin negara tujuan ekspor.
     - cetak() untuk cetak semua info eksportir + tabel buah & negara ekspor.
 
-4. kelas buah 
-    atribut :
+4. kelas Buah 
+    
+   atribut :
     - kode buah     (kode unik buat setiap buah)
     - nama          (nama buah) 
     - harga         (harga buah per kg)
@@ -56,8 +60,9 @@ disini saya ngambil tema terkait pengusaha.
     - Setter, ubah nilai atribut
     - cetak() untuk bikin string rapi untuk ditampilkan di tabel.
 
-5. kelas olahan buah
-    atribut :
+5. kelas OlahanBuah
+
+   atribut :
     - kode olahan           (kode unik olahan) 
     - nama olahan           (nama produk olahan) 
     - bahan yang digunakan  (daftar buah yang dipakai untuk olahan)
@@ -67,7 +72,8 @@ disini saya ngambil tema terkait pengusaha.
     - tambah_bahan(buah), tambahkan buah ke olahan.
     - cetak(), cetak info olahan + tabel bahan yang dipakai.
 
-6. kelas tempat jualan buah
+6. kelas TempatJualanBuah
+
     atribut :
     - kode tempat   (kode unik tempat jualan)      
     - nama          (nama tempat jualan) 
@@ -78,7 +84,8 @@ disini saya ngambil tema terkait pengusaha.
     - Getter/Setter, ambil/ubah info tempat.
     - cetak(), cetak info satu baris untuk tabel tempat jualan.
 
-7. kelas negara eksporti buah
+7. kelas NegaraEksportBuah
+   
     atribut : 
     - kode negara       (kode unik negara)
     - nama negara       (nama negara)
@@ -88,12 +95,16 @@ disini saya ngambil tema terkait pengusaha.
     - Getter/Setter, ambil atau ubah info negara.
     - cetak() untuk bikin string rapi untuk tabel negara ekspor.
 
-8. kelas standar ekspor 
+8. kelas StandarEkspor
+   
     atribut :
     - kode standar  (kode unik standar ekspor)
     - nama standar  (nama standar)
     - kualitas buah (kualitas buah sesuai standar) 
     - level packing (cara packing buah, misal "High" atau "Medium)
+
+    method :
+    - Getter/Setter, ambil atau ubah info standar
 
 
 ## penjelasan desain program 
